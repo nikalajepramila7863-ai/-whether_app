@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌦️ Advanced Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+<div class="container">
+    <div class="app">
+        <div class="header">
+            <h1>🌦️ Weather App</h1>
+            <p class="subtitle">Get Real-Time Weather Updates</p>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="cityInput" placeholder="Search city name..." autocomplete="off">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Loading weather data...</p>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+            <div class="weather-header">
+                <div class="city-info">
+                    <h2 id="cityName"></h2>
+                    <p id="location" class="location"></p>
+                    <p id="coordinates" class="coordinates"></p>
+                    <p id="dateTime" class="date-time"></p>
+                </div>
+                <img id="icon" alt="weather icon" class="weather-icon">
+            </div>
+            
+            <div class="temperature-section">
+                <p id="temperature" class="temperature"></p>
+                <p id="description" class="description"></p>
+                <p id="feelsLike" class="feels-like"></p>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label">💧 Humidity</span>
+                    <span id="humidity" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">💨 Wind Speed</span>
+                    <span id="windSpeed" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">🧭 Pressure</span>
+                    <span id="pressure" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">👁️ Visibility</span>
+                    <span id="visibility" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">🌡️ Feels Like</span>
+                    <span id="feelsLikeValue" class="detail-value"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">📈 UV Index</span>
+                    <span id="uvIndex" class="detail-value">N/A</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-history" id="searchHistory">
+            <p class="history-label">Recent Searches:</p>
+            <div class="history-items" id="historyItems"></div>
+        </div>
+
+        <p class="error" id="error"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
